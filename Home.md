@@ -1,6 +1,7 @@
 # Implant architecture
 
-![z-beac0n-arch](https://github.com/user-attachments/assets/29ce5604-3eca-41a2-85c2-cc93947f71e5)
+![z-beac0n-implant](https://github.com/user-attachments/assets/ed7e8782-08df-4bb9-8167-f887702d0106)
+
 
 Software implants based on `bof-launcher` library are characterized by open and very flexible architecture that allows one for practically endless possibilities when building his implant. This is especially important during various adversary simulations engagements because:
 
