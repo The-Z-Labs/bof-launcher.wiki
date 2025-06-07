@@ -1,9 +1,8 @@
 # z-beac0n Implant architecture
 
-[z-beac0n](https://github.com/The-Z-Labs/bof-launcher/tree/main/examples/implant) is an example of software implant written with [bof-launcher](https://github.com/The-Z-Labs/bof-launcher) library.
+[z-beac0n](https://github.com/The-Z-Labs/bof-launcher/tree/main/examples/implant) is an example of software implant written with [bof-launcher](https://github.com/The-Z-Labs/bof-launcher) library, conceptually it looks like that:
 
-![z-beac0n-implant](https://github.com/user-attachments/assets/ed7e8782-08df-4bb9-8167-f887702d0106)
-
+![z-beac0n-arch](https://github.com/user-attachments/assets/da2a7b68-a246-4a01-bcf1-f051caf702cc)
 
 Software implants based on `bof-launcher` library are characterized by open and very flexible architecture that allows one for practically endless possibilities when building his implant. This is especially important during various adversary simulations engagements because:
 
@@ -17,3 +16,6 @@ That being said the `z-beac0n` implant is comprised of only two small components
 
 Every additional capability that is required is provided by additional BOFs that are managed by the `BOF0` using `bof-launcher` API.
 
+`z-beac0n` in stageless form:
+
+![z-beac0n-stageless-implant](https://github.com/user-attachments/assets/1b173816-b68b-4210-9ae1-23bf197b7dc2)
