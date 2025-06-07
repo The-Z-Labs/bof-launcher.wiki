@@ -1,4 +1,6 @@
-# Implant architecture
+# z-beac0n Implant architecture
+
+[z-beac0n](https://github.com/The-Z-Labs/bof-launcher/tree/main/examples/implant) is an example of software implant written with [bof-launcher](https://github.com/The-Z-Labs/bof-launcher) library.
 
 ![z-beac0n-implant](https://github.com/user-attachments/assets/ed7e8782-08df-4bb9-8167-f887702d0106)
 
