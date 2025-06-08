@@ -18,5 +18,6 @@ Every additional capability that is required is provided by additional BOFs that
 
 `z-beac0n` in stageless form:
 
-![z-beac0n-stageless](https://github.com/user-attachments/assets/30445b9e-c526-4622-aff6-418ec1b16bb0)
+![z-beac0n-stageless(1)](https://github.com/user-attachments/assets/fb65e421-8531-444b-9288-33218dbe1b6f)
+
 
