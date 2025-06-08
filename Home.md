@@ -21,3 +21,7 @@ Every additional capability that is required is provided by additional BOFs that
 ![z-beac0n-stageless(1)](https://github.com/user-attachments/assets/fb65e421-8531-444b-9288-33218dbe1b6f)
 
 
+`z-beac0n` in staged form:
+
+![z-beac0n-staged](https://github.com/user-attachments/assets/8daf6e8a-9d14-4a2d-8ff1-092021ac42fb)
+
