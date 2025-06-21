@@ -16,12 +16,29 @@ That being said the `z-beac0n` implant is comprised of only two small components
 
 Every additional capability that is required is provided by additional BOFs that are managed by the `BOF0` using `bof-launcher` API.
 
-`z-beac0n` in stageless form:
+# z-beac0n Implant files and artifacts
+
+By default `z-beac0n` implant is compiled to stageless form:
 
 ![z-beac0n-stageless(1)](https://github.com/user-attachments/assets/fb65e421-8531-444b-9288-33218dbe1b6f)
 
+It's components are available in `example/implant` directory:
 
-`z-beac0n` in staged form:
+[shellcode.zig](https://github.com/The-Z-Labs/bof-launcher/blob/main/examples/implant/src/shellcode.zig) - initial code that will run and load additional parts of the implant,
+[main.zig](https://github.com/The-Z-Labs/bof-launcher/blob/main/examples/implant/src/main.zig) - ELF executable that will be loaded by the shellcode,
+[z-beac0n core BOF](https://github.com/The-Z-Labs/bof-launcher/blob/main/bofs/src/z-beac0n-core.zig) - `BOF 0` that will orchestrate implant's operations.
+
+Building artifacts will be available in `zig-out/bin/` directory:
+
+```
+# ELF executable
+z-beac0n_lin_x64
+
+# PIC shellcode
+z-beac0n_lin_x64.bin
+``` 
+
+It is possible to build the implant to a staged form, as conceptually shown below:
 
 ![z-beac0n-staged](https://github.com/user-attachments/assets/8daf6e8a-9d14-4a2d-8ff1-092021ac42fb)
 
