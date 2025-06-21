@@ -28,7 +28,7 @@ It's components are available in `example/implant` directory:
 - [main.zig](https://github.com/The-Z-Labs/bof-launcher/blob/main/examples/implant/src/main.zig) - ELF executable that will be loaded by the shellcode,
 - [z-beac0n core BOF](https://github.com/The-Z-Labs/bof-launcher/blob/main/bofs/src/z-beac0n-core.zig) - `BOF 0` that will orchestrate implant's operations.
 
-Building artifacts will be available in `zig-out/bin/` directory:
+Build artifacts will be available in `zig-out/bin/` directory:
 
 ```
 # ELF executable
