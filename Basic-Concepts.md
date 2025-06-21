@@ -4,6 +4,8 @@
 
 # bof-launcher API
 
+bof-launcher library exposes following, well thought and efficient `API`:
+
 ```
 int bofLauncherInit(void);
 void bofLauncherRelease(void);
